@@ -28,14 +28,14 @@ text{font-family:'Hanken','Helvetica Neue',Arial,sans-serif;}
 <rect data-dk="d2" x='1040' y='140' width='88' height='88' rx='14' fill='#22305a' stroke='#161616' stroke-opacity='.14'/>
 <circle cx='1060' cy='160' r='5' fill='#e2462b'/>
 <text x="1054" y="212" font-size="30" font-weight="700" fill="#f1efea" text-anchor="start" letter-spacing="-1">03</text>
-<rect data-dk="d2" x='836' y='242' width='88' height='88' rx='14' fill='#1f4d3d' stroke='#161616' stroke-opacity='.14'/>
-<circle cx='856' cy='262' r='5' fill='#f1efea'/>
+<rect data-dk="d2" x='836' y='242' width='88' height='88' rx='14' fill='#101822' stroke='#161616' stroke-opacity='.14'/>
+<circle cx='856' cy='262' r='5' fill='#ffd603'/>
 <text x="850" y="314" font-size="30" font-weight="700" fill="#f1efea" text-anchor="start" letter-spacing="-1">04</text>
-<rect data-dk="d2" x='938' y='242' width='88' height='88' rx='14' fill='#f1efea' stroke='#161616' stroke-opacity='.14'/>
-<circle cx='958' cy='262' r='5' fill='#e2462b'/>
-<text x="952" y="314" font-size="30" font-weight="700" fill="#161616" text-anchor="start" letter-spacing="-1">05</text>
-<rect data-dk="d2" x='1040' y='242' width='88' height='88' rx='14' fill='#101822' stroke='#161616' stroke-opacity='.14'/>
-<circle cx='1060' cy='262' r='5' fill='#ffd603'/>
-<text x="1054" y="314" font-size="30" font-weight="700" fill="#f1efea" text-anchor="start" letter-spacing="-1">06</text>
+<rect data-dk="d2" x='938' y='242' width='88' height='88' rx='14' fill='#1f4d3d' stroke='#161616' stroke-opacity='.14'/>
+<circle cx='958' cy='262' r='5' fill='#f1efea'/>
+<text x="952" y="314" font-size="30" font-weight="700" fill="#f1efea" text-anchor="start" letter-spacing="-1">05</text>
+<rect data-dk="d2" x='1040' y='242' width='88' height='88' rx='14' fill='#f1efea' stroke='#161616' stroke-opacity='.14'/>
+<circle cx='1060' cy='262' r='5' fill='#e2462b'/>
+<text x="1054" y="314" font-size="30" font-weight="700" fill="#161616" text-anchor="start" letter-spacing="-1">06</text>
 <text data-dk="d3" x="836" y="372" font-size="13.5" font-weight="700" fill="#161616" text-anchor="start" letter-spacing="2.2" opacity="0.55">SIX CASE STUDIES, BELOW</text>
 </svg>

@@ -21,15 +21,15 @@ STUDIES = [
     dict(repo="ad-shop", n="03", label="PAID ADS", name="Ad Shop",
          sub=["An ad agency run by agents,", "with me as the client."],
          card=NAVY, accent=RED, fg=PAPER),
-    dict(repo="command-center", n="04", label="FAMILY", name="Command Center", full="O’Connor Command Center",
-         sub=["Turns a household inbox into", "what needs me, and by when."],
-         card=FOREST, accent=PAPER, fg=PAPER),
-    dict(repo="custom-connectors", n="05", label="PLUMBING", name="Custom Connectors",
-         sub=["Eight connectors I built so my", "agents can do the actual work."],
-         card=PAPER, accent=RED, fg=INK),
-    dict(repo="abenaki", n="06", label="SKI CLUB", name="Abenaki",
+    dict(repo="abenaki", n="04", label="SKI CLUB", name="Abenaki",
          sub=["A real ski club runs on it.", "I built it with coding agents."],
          card=NIGHT, accent=YELLOW, fg=PAPER),
+    dict(repo="command-center", n="05", label="FAMILY", name="Command Center", full="O’Connor Command Center",
+         sub=["Turns a household inbox into", "what needs me, and by when."],
+         card=FOREST, accent=PAPER, fg=PAPER),
+    dict(repo="custom-connectors", n="06", label="PLUMBING", name="Custom Connectors",
+         sub=["Eight connectors I built so my", "agents can do the actual work."],
+         card=PAPER, accent=RED, fg=INK),
 ]
 
 
