@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="Ryan O'Connor. Seller, operator, builder. You either build it or you sell it.">
+<img src="assets/banner.svg" width="100%" alt="Ryan O'Connor. Seller, operator, builder.">
 
 I'm a startup exec focused on building and selling. I sold two early-stage companies, launched new lines of business at Spotify, and now run product and partnerships at [Superintelligent](https://besuper.ai), selling into Fortune 500 companies.
 
