@@ -13,7 +13,7 @@ YELLOW = "#ffd603"
 # repo, numeral, label, name, subtitle, card colour, accent, text colour
 STUDIES = [
     dict(repo="front-desk", n="01", label="CUSTOMER OPERATIONS", name="Front Desk",
-         sub=["Reads and replies to customers in Gmail,", "fulfills requests in HubSpot and Stripe."],
+         sub=["Moves people in our training platform, bills", "in Stripe, updates HubSpot, replies in Gmail."],
          card="#262625", accent=RED, fg=PAPER),
     dict(repo="name-tag", n="02", label="CONTACTS", name="Name Tag",
          sub=["Turns a personal email into a professional", "HubSpot profile via Clay, for ICP analysis."],

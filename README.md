@@ -4,7 +4,7 @@ I'm a startup exec focused on building and selling. I sold two early-stage compa
 
 I also build the systems behind the deals, with Claude Code. Below are six of them, each written up as a case study: what it does, how it's built, what it has done so far and, for five of them, excerpts of the code with tests you can run.
 
-<a href="https://github.com/ryanjoconnor/front-desk"><img src="assets/front-desk.svg" width="100%" alt="01, Front Desk, customer operations: reads and replies to customers in Gmail, fulfills requests in HubSpot and Stripe. Read the case study."></a>
+<a href="https://github.com/ryanjoconnor/front-desk"><img src="assets/front-desk.svg" width="100%" alt="01, Front Desk, customer operations: moves people in our training platform, bills in Stripe, updates HubSpot, replies in Gmail. Read the case study."></a>
 
 <a href="https://github.com/ryanjoconnor/name-tag"><img src="assets/name-tag.svg" width="100%" alt="02, Name Tag, contacts: turns a personal email into a professional HubSpot profile via Clay, for ICP analysis. Read the case study."></a>
 
