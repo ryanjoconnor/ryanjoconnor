@@ -10,7 +10,7 @@ I also build the systems behind the deals, with Claude Code. Below are six of th
 
 <a href="https://github.com/ryanjoconnor/ad-shop"><img src="assets/ad-shop.svg" width="100%" alt="03, Ad Shop, paid ads: an ad agency run by agents, with me as the client. Read the case study."></a>
 
-<a href="https://github.com/ryanjoconnor/abenaki"><img src="assets/abenaki.svg" width="100%" alt="04, Abenaki, ski club: a real ski club runs on it, and I built it with coding agents. Read the case study."></a>
+<a href="https://github.com/ryanjoconnor/abenaki"><img src="assets/abenaki.svg" width="100%" alt="04, Abenaki Ski Team, ski club: a custom website and CMS for the ski club my boys love. Read the case study."></a>
 
 <a href="https://github.com/ryanjoconnor/command-center"><img src="assets/command-center.svg" width="100%" alt="05, O'Connor Command Center, family: turns a household inbox into what needs me, and by when. Read the case study."></a>
 
