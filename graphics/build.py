@@ -12,14 +12,14 @@ YELLOW = "#ffd603"
 
 # repo, numeral, label, name, subtitle, card colour, accent, text colour
 STUDIES = [
-    dict(repo="front-desk", n="01", label="CUSTOMERS", name="Front Desk",
-         sub=["Answers customer email, then does", "what the reply promised."],
+    dict(repo="front-desk", n="01", label="CUSTOMER OPERATIONS", name="Front Desk",
+         sub=["Reads and replies to customers, fulfills", "requests in every system, and follows up."],
          card="#262625", accent=RED, fg=PAPER),
     dict(repo="name-tag", n="02", label="CONTACTS", name="Name Tag",
-         sub=["Turns a personal email address", "into a professional profile."],
+         sub=["Turns a personal email address into a", "professional CRM profile for ICP analysis."],
          card=TONE_RED, accent=PAPER, fg=PAPER),
     dict(repo="ad-shop", n="03", label="PAID ADS", name="Ad Shop",
-         sub=["An ad agency run by agents,", "with me as the client."],
+         sub=["An ad agency run by agents,", "with my company as the client."],
          card=NAVY, accent=RED, fg=PAPER),
     dict(repo="abenaki", n="04", label="SKI CLUB", name="Abenaki Ski Team",
          sub=["A custom website and CMS for", "the ski club my boys love."],
