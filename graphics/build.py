@@ -56,27 +56,47 @@ def card(s, W=1200, H=330):
                desc=f"{name}: {' '.join(s['sub'])} Read the case study.")
 
 
-def banner(th, W=1200, H=376):
+# The Jim Henson line that opens ryanjoconnor.com (Ryan, 5 Dec 2026: no squares, the quote instead).
+QUOTE = ["There’s no word yet", "for good friends", "who’ve just met.”"]
+
+# Seller, Operator, Builder in the site's role colours (globals.css, .role-*): Seller in the text
+# colour, Operator green, Builder red (Ryan, 5 Dec 2026). The site's green, #5fb48e, sits on dark
+# only; on the light paper it falls to 2.2:1, so light mode takes a deeper shade of it, at the
+# same contrast as the red (3.6:1). The commas stay quiet so the colour is on the words.
+OPERATOR = {"light": "#3a8c69", "dark": "#5fb48e"}
+
+
+def roles(x, y, th, *, size, ink):
+    words = [("Seller", ink), ("Operator", OPERATOR[th]), ("Builder", RED)]
+    parts = []
+    for i, (word, colour) in enumerate(words):
+        parts.append(f"<tspan fill='{colour}'>{word}</tspan>")
+        if i < len(words) - 1:
+            parts.append(f"<tspan fill='{ink}' fill-opacity='.4'>, </tspan>")
+    return f"<text x='{x}' y='{y}' font-size='{size}' font-weight='500'>{''.join(parts)}</text>"
+
+
+def banner(th, W=1200, H=344):
+    """Name on the left, the Henson quote on the right, held together by three shared lines:
+    the quote's first capitals start level with the name's, its last line sits on the subtitle's
+    baseline, and the attribution sits on the address's. Its longest line ends 72 from the right
+    edge, the same margin as the left, and its opening mark hangs outside so the words line up."""
     dark = th == "dark"
     bg, ink = (INK, PAPER) if dark else (PAPER, INK)
+    qx, qy, qlh, base = 790, 101, 54.5, 268
     b = [f"<defs>{grain(opacity=.09)}<clipPath id='c'><rect width='{W}' height='{H}' rx='28'/></clipPath></defs>",
          f"<g clip-path='url(#c)'><rect width='{W}' height='{H}' fill='{bg}'/><rect width='{W}' height='{H}' filter='url(#grain)'/></g>",
          f"<rect x='.5' y='.5' width='{W-1}' height='{H-1}' rx='28' fill='none' stroke='{ink}' stroke-opacity='.10'/>",
-         # the name's capitals start level with the tiles' tops; the address shares the tiles' caption line
-         text(66, 146, "Ryan O’Connor", size=104, weight=600, fill=ink, ls=-3.5),
-         text(72, 214, "Seller, Operator, Builder", size=36, weight=400, fill=ink, opacity=.74),
-         text(72, 304, "ryanjoconnor.com", size=17, weight=500, fill=ink, opacity=.5)]
-    # the six case studies below, as tiles in their own colours
-    tw, gap, x0, y0 = 88, 14, W - 72 - 3 * 88 - 2 * 14, 72
-    for i, s in enumerate(STUDIES):
-        x, y = x0 + (i % 3) * (tw + gap), y0 + (i // 3) * (tw + gap)
-        b.append(f"<rect x='{x}' y='{y}' width='{tw}' height='{tw}' rx='14' fill='{s['card']}' stroke='{ink}' stroke-opacity='.14'/>")
-        b.append(f"<circle cx='{x+20}' cy='{y+20}' r='5' fill='{s['accent']}'/>")
-        b.append(text(x + 14, y + tw - 16, s["n"], size=30, weight=700, fill=s["fg"], ls=-1))
-    b.append(text(x0, y0 + 2 * tw + gap + 42, "SIX CASE STUDIES, BELOW", size=13.5, weight=700, fill=ink, ls=2.2, opacity=.55))
+         text(66, 140, "Ryan O’Connor", size=96, weight=600, fill=ink, ls=-3.5),
+         roles(72, qy + 2 * qlh, th, size=36, ink=ink),
+         text(72, base, "ryanjoconnor.com", size=19, weight=500, fill=ink, opacity=.5),
+         text(qx - 1, qy, "“", size=40, weight=500, fill=ink, anchor="end"),
+         lines(qx, qy, QUOTE, size=40, lh=qlh, weight=500, fill=ink, ls=-1),
+         # plain, like the address it shares a line with: the colour stays on the three roles
+         text(qx + 1, base, "JIM HENSON", size=16, weight=700, fill=ink, ls=2.4, opacity=.5)]
     return svg(W, H, "\n".join(b), title="Ryan O’Connor",
                desc="Ryan O’Connor. Seller, operator, builder. "
-                    "Six tiles, one for each case study below.")
+                    "“There’s no word yet for good friends who’ve just met.” Jim Henson.")
 
 
 if __name__ == "__main__":
