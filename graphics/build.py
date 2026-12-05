@@ -10,23 +10,24 @@ OUT = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else pathlib.Path(__file__).
 NIGHT = "#101822"
 YELLOW = "#ffd603"
 
-# repo, numeral, label, name, subtitle, card colour, accent, text colour
+# repo, numeral, label, name, subtitle, card colour, accent, text colour. How I Ship leads (Ryan, 5 Dec 2026:
+# "That's what people are going to want to know and understand first"); Command Center came off the profile the same day.
 STUDIES = [
-    dict(repo="front-desk", n="01", label="CUSTOMER OPERATIONS", name="Front Desk",
+    dict(repo="how-i-ship", n="01", label="ENGINEERING", name="How I Ship",
+         sub=["How every system below gets planned, tracked", "and checked before anything ships."],
+         card=LILAC, accent=PAPER, fg=PAPER),
+    dict(repo="front-desk", n="02", label="CUSTOMER OPERATIONS", name="Front Desk",
          sub=["Moves people in our training platform, bills", "in Stripe, updates HubSpot, replies in Gmail."],
          card="#262625", accent=RED, fg=PAPER),
-    dict(repo="name-tag", n="02", label="CONTACTS", name="Name Tag",
+    dict(repo="name-tag", n="03", label="CONTACTS", name="Name Tag",
          sub=["Turns a personal email into a professional", "HubSpot profile via Clay, for ICP analysis."],
          card=TONE_RED, accent=PAPER, fg=PAPER),
-    dict(repo="ad-shop", n="03", label="PAID ADS", name="Ad Shop",
+    dict(repo="ad-shop", n="04", label="PAID ADS", name="Ad Shop",
          sub=["An ad agency run by agents for my company,", "across LinkedIn, HubSpot and Google Analytics."],
          card=NAVY, accent=RED, fg=PAPER),
-    dict(repo="abenaki", n="04", label="SKI CLUB", name="Abenaki Ski Team",
+    dict(repo="abenaki", n="05", label="SKI CLUB", name="Abenaki Ski Team",
          sub=["A custom website and CMS for the ski club", "my boys love, on Next.js, Stripe and Vercel."],
          card=NIGHT, accent=YELLOW, fg=PAPER),
-    dict(repo="command-center", n="05", label="FAMILY", name="Command Center", full="O’Connor Command Center",
-         sub=["Turns a household Gmail into what needs me,", "and by when, with Google Calendar and Drive."],
-         card=FOREST, accent=PAPER, fg=PAPER),
     dict(repo="custom-connectors", n="06", label="PLUMBING", name="Custom Connectors",
          sub=["Connectors I built so my agents can work in", "Gmail, Calendar, HubSpot and LinkedIn Ads."],
          card=PAPER, accent=RED, fg=INK),
