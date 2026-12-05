@@ -13,22 +13,22 @@ YELLOW = "#ffd603"
 # repo, numeral, label, name, subtitle, card colour, accent, text colour
 STUDIES = [
     dict(repo="front-desk", n="01", label="CUSTOMER OPERATIONS", name="Front Desk",
-         sub=["Reads and replies to customers, fulfills", "requests in every system, and follows up."],
+         sub=["Reads and replies to customers in Gmail,", "fulfills requests in HubSpot and Stripe."],
          card="#262625", accent=RED, fg=PAPER),
     dict(repo="name-tag", n="02", label="CONTACTS", name="Name Tag",
-         sub=["Turns a personal email address into a", "professional CRM profile for ICP analysis."],
+         sub=["Turns a personal email into a professional", "HubSpot profile via Clay, for ICP analysis."],
          card=TONE_RED, accent=PAPER, fg=PAPER),
     dict(repo="ad-shop", n="03", label="PAID ADS", name="Ad Shop",
-         sub=["An ad agency run by agents,", "with my company as the client."],
+         sub=["An ad agency run by agents for my company,", "across LinkedIn, HubSpot and Google Analytics."],
          card=NAVY, accent=RED, fg=PAPER),
     dict(repo="abenaki", n="04", label="SKI CLUB", name="Abenaki Ski Team",
-         sub=["A custom website and CMS for", "the ski club my boys love."],
+         sub=["A custom website and CMS for the ski club", "my boys love, on Next.js, Stripe and Vercel."],
          card=NIGHT, accent=YELLOW, fg=PAPER),
     dict(repo="command-center", n="05", label="FAMILY", name="Command Center", full="O’Connor Command Center",
-         sub=["Turns a household inbox into", "what needs me, and by when."],
+         sub=["Turns a household Gmail into what needs me,", "and by when, with Google Calendar and Drive."],
          card=FOREST, accent=PAPER, fg=PAPER),
     dict(repo="custom-connectors", n="06", label="PLUMBING", name="Custom Connectors",
-         sub=["Eight connectors I built so my", "agents can do the actual work."],
+         sub=["Connectors I built so my agents can work in", "Gmail, Calendar, HubSpot and LinkedIn Ads."],
          card=PAPER, accent=RED, fg=INK),
 ]
 
