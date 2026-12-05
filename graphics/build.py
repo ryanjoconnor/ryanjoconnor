@@ -10,31 +10,25 @@ OUT = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else pathlib.Path(__file__).
 NIGHT = "#101822"
 YELLOW = "#ffd603"
 
-# repo, numeral, label, name, subtitle, two numbers, card colour, accent, text colour
+# repo, numeral, label, name, subtitle, card colour, accent, text colour
 STUDIES = [
     dict(repo="front-desk", n="01", label="CUSTOMERS", name="Front Desk",
          sub=["Answers customer email, then does", "what the reply promised."],
-         stats=[("406", "inbox threads handled"), ("361", "tests, each naming a failure")],
          card="#262625", accent=RED, fg=PAPER),
     dict(repo="name-tag", n="02", label="CONTACTS", name="Name Tag",
          sub=["Turns a personal email address", "into a professional profile."],
-         stats=[("185", "contacts handled"), ("68%", "matched after a name check")],
          card=TONE_RED, accent=PAPER, fg=PAPER),
     dict(repo="ad-shop", n="03", label="PAID ADS", name="Ad Shop",
          sub=["An ad agency run by agents,", "with me as the client."],
-         stats=[("21", "ad texts approved"), ("292", "tests before every merge")],
          card=NAVY, accent=RED, fg=PAPER),
     dict(repo="command-center", n="04", label="FAMILY", name="Command Center", full="O’Connor Command Center",
          sub=["Turns a household inbox into", "what needs me, and by when."],
-         stats=[("39", "commits on day one"), ("0", "emails sent or filed")],
          card=FOREST, accent=PAPER, fg=PAPER),
     dict(repo="custom-connectors", n="05", label="PLUMBING", name="Custom Connectors",
          sub=["Eight connectors I built so my", "agents can do the actual work."],
-         stats=[("101", "tools in 8 connectors"), ("0", "keys in Git")],
          card=PAPER, accent=RED, fg=INK),
     dict(repo="abenaki", n="06", label="SKI CLUB", name="Abenaki",
          sub=["A real ski club runs on it.", "I built it with coding agents."],
-         stats=[("43", "days to the live site"), ("780", "pull requests")],
          card=NIGHT, accent=YELLOW, fg=PAPER),
 ]
 
@@ -50,22 +44,16 @@ def card(s, W=1200, H=330):
     b = [f"<defs>{grain(opacity=.09)}<clipPath id='c'><rect width='{W}' height='{H}' rx='24'/></clipPath></defs>",
          f"<g clip-path='url(#c)'><rect width='{W}' height='{H}' fill='{s['card']}'/><rect width='{W}' height='{H}' filter='url(#grain)'/></g>",
          f"<rect x='.5' y='.5' width='{W-1}' height='{H-1}' rx='24' fill='none' stroke='{p}' stroke-opacity='.10'/>",
-         text(56, 68, s["n"], size=20, weight=700, fill=s["accent"], ls=2.4),
-         text(100, 68, s["label"], size=20, weight=700, fill=p, ls=2.6, opacity=.82),
+         text(56, 68, s["label"], size=20, weight=700, fill=s["accent"], ls=2.6),
          text(W - 84, 68, "READ THE CASE STUDY", size=16, weight=700, fill=p, ls=2.2, opacity=.6, anchor="end"),
          arrow(W - 56, 62, fill=p, opacity=.6),
          f"<line x1='56' y1='92' x2='{W-56}' y2='92' stroke='{p}' stroke-opacity='.22'/>",
          text(52, 180, s["name"], size=name_size, weight=600, fill=p, ls=-3),
          lines(56, 240, s["sub"], size=34, lh=46, weight=400, fill=p, opacity=.74),
-         f"<line x1='800' y1='124' x2='800' y2='292' stroke='{p}' stroke-opacity='.22'/>"]
-    for i, (big, label) in enumerate(s["stats"]):
-        y = 172 + i * 92
-        b.append(text(832, y, big, size=60, weight=600, fill=p, ls=-2))
-        b.append(text(834, y + 32, label, size=22, weight=500, fill=p, opacity=.74))
-    stats = ". ".join(f"{big} {label}" for big, label in s["stats"])
+         text(W - 50, 296, s["n"], size=176, weight=700, fill=p, ls=-7, anchor="end")]
     name = s.get("full", s["name"])
     return svg(W, H, "\n".join(b), title=f"{s['n']} {name}",
-               desc=f"{name}: {' '.join(s['sub'])} {stats}. Read the case study.")
+               desc=f"{name}: {' '.join(s['sub'])} Read the case study.")
 
 
 def banner(th, W=1200, H=430):
