@@ -56,7 +56,7 @@ def card(s, W=1200, H=330):
                desc=f"{name}: {' '.join(s['sub'])} Read the case study.")
 
 
-def banner(th, W=1200, H=430):
+def banner(th, W=1200, H=406):
     dark = th == "dark"
     bg, ink = (INK, PAPER) if dark else (PAPER, INK)
     b = [f"<defs>{grain(opacity=.09)}<clipPath id='c'><rect width='{W}' height='{H}' rx='28'/></clipPath></defs>",
@@ -66,8 +66,7 @@ def banner(th, W=1200, H=430):
          f"<line x1='72' y1='104' x2='{W-72}' y2='104' stroke='{ink}' stroke-opacity='.2'/>",
          text(66, 228, "Ryan O’Connor", size=104, weight=600, fill=ink, ls=-3.5),
          text(72, 296, "You either build it or you sell it.", size=36, weight=400, fill=ink, opacity=.74),
-         text(72, 344, "I build what I sell.", size=36, weight=600, fill=ink),
-         text(72, 396, "ryanjoconnor.com", size=17, weight=500, fill=ink, opacity=.5)]
+         text(72, 372, "ryanjoconnor.com", size=17, weight=500, fill=ink, opacity=.5)]  # on the tiles' caption line
     # the six case studies below, as tiles in their own colours
     tw, gap, x0, y0 = 88, 14, W - 72 - 3 * 88 - 2 * 14, 140
     for i, s in enumerate(STUDIES):
@@ -77,7 +76,7 @@ def banner(th, W=1200, H=430):
         b.append(text(x + 14, y + tw - 16, s["n"], size=30, weight=700, fill=s["fg"], ls=-1))
     b.append(text(x0, y0 + 2 * tw + gap + 42, "SIX CASE STUDIES, BELOW", size=13.5, weight=700, fill=ink, ls=2.2, opacity=.55))
     return svg(W, H, "\n".join(b), title="Ryan O’Connor",
-               desc="Ryan O’Connor. Seller, operator, builder. You either build it or you sell it. I build what I sell. "
+               desc="Ryan O’Connor. Seller, operator, builder. You either build it or you sell it. "
                     "Six tiles, one for each case study below.")
 
 
