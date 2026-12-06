@@ -10,10 +10,10 @@ OUT = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else pathlib.Path(__file__).
 NIGHT = "#101822"
 YELLOW = "#ffd603"
 
-# repo, numeral, label, name, subtitle, card colour, accent, text colour. How I Ship leads (Ryan, 5 Dec 2026:
+# repo, numeral, label, name, subtitle, card colour, accent, text colour. How It Ships leads (Ryan, 5 Dec 2026:
 # "That's what people are going to want to know and understand first"); Command Center came off the profile the same day.
 STUDIES = [
-    dict(repo="how-i-ship", n="01", label="ENGINEERING", name="How I Ship",
+    dict(repo="how-it-ships", n="01", label="ENGINEERING", name="How It Ships",
          sub=["How every system below gets planned, tracked", "and checked before anything ships."],
          card=LILAC, accent=PAPER, fg=PAPER),
     dict(repo="front-desk", n="02", label="CUSTOMER OPERATIONS", name="Front Desk",
