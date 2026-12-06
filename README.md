@@ -1,8 +1,8 @@
 <img src="assets/banner.svg" width="100%" alt="Ryan O'Connor. Seller, operator, builder. “There’s no word yet for good friends who’ve just met.” Jim Henson.">
 
-I'm a startup exec focused on building and selling. I sold two early-stage companies, launched new lines of business at Spotify, and now run product and partnerships at [Superintelligent](https://besuper.ai), selling into Fortune 500 companies.
+A startup exec focused on building and selling. Sold two early stage companies; launched new lines of business at Spotify, and now run all things product and partnerships selling into Fortune 500 companies at [Superintelligent](https://besuper.ai)
 
-I also build the systems behind the deals with AI coding tools. Below are 5 case studies along with an overview for how I ship the work. Case studies are from live projects, with tests you can run wherever available.
+More recently, I've been building agents and platforms with AI coding tools. Below are a few case studies along with an overview explaining how I ship the work (and not leaving it to vibes). Some of the studies have tests you can run (if you're interested)
 
 <a href="https://github.com/ryanjoconnor/shipping-ai-code"><img src="assets/shipping-ai-code.svg" width="100%" alt="01, Shipping AI Code, engineering: how every system below gets planned, tracked and checked before anything ships. Read the case study."></a>
 
