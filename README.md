@@ -4,7 +4,7 @@ I'm a startup exec focused on building and selling. I sold two early-stage compa
 
 I also build the systems behind the deals, with Claude Code. First, how I make sure they work: how every one of them is planned, tracked and checked before anything ships. Then five of them, each written up as a case study: what it does, how it's built, what it has done so far, and excerpts of the code with tests you can run.
 
-<a href="https://github.com/ryanjoconnor/how-it-ships"><img src="assets/how-it-ships.svg" width="100%" alt="01, How It Ships, engineering: how every system below gets planned, tracked and checked before anything ships. Read the case study."></a>
+<a href="https://github.com/ryanjoconnor/shipping-ai-code"><img src="assets/shipping-ai-code.svg" width="100%" alt="01, Shipping AI Code, engineering: how every system below gets planned, tracked and checked before anything ships. Read the case study."></a>
 
 <a href="https://github.com/ryanjoconnor/front-desk"><img src="assets/front-desk.svg" width="100%" alt="02, Front Desk, customer operations: moves people in our training platform, bills in Stripe, updates HubSpot, replies in Gmail. Read the case study."></a>
 
