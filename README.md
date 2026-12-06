@@ -16,6 +16,4 @@ I also build the systems behind the deals with AI coding tools. Below are 5 case
 
 <a href="https://github.com/ryanjoconnor/custom-connectors"><img src="assets/custom-connectors.svg" width="100%" alt="06, Custom Connectors, plumbing: connectors I built so my agents can work in Gmail, Calendar, HubSpot and LinkedIn Ads. Read the case study."></a>
 
-**What's here, and what isn't.** The systems' own code stays private, because it runs on real accounts and real people's data. The case studies show how each one works and count what it has done, never the records themselves.
-
-[ryanjoconnor.com](https://ryanjoconnor.com) · [LinkedIn](https://www.linkedin.com/in/ryanjoconnor/)
+[Website](https://ryanjoconnor.com) · [LinkedIn](https://www.linkedin.com/in/ryanjoconnor/)
