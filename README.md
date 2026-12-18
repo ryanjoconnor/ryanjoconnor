@@ -2,7 +2,7 @@
 
 I'm a startup exec focused on building and selling. Sold two early stage companies; launched new lines of business at Spotify, and now run all things product and partnerships selling into Fortune 500 companies at [Superintelligent](https://besuper.ai)
 
-Recently, I've been building agents and platforms with AI coding tools. Below are a few case studies along with an overview explaining how I ship the work. Some of the studies include tests you can run if you're interested.
+Recently, I've been building agents and platforms with AI coding tools. Below are a few case studies along with an overview explaining how I ship the work as a non-engineer. Some of the examples include tests you can run yourself.
 
 <a href="https://github.com/ryanjoconnor/shipping-ai-code"><img src="assets/shipping-ai-code.svg" width="100%" alt="01, Shipping AI Code, engineering: how every system below gets planned, tracked and checked before anything ships. Read the case study."></a>
 
